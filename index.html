@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Spice Hut — Authentic Flavors</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <h1 class="brand"><span class="logo-pepper" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" fill-rule="evenodd"><path d="M20 28c0 12 12 18 12 18s12-6 12-18c0-9-9-18-12-18S20 19 20 28z" fill="#c62828"/><path d="M36 10s-2 4-7 4" stroke="#3e1a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>Spice Hut</h1>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#menu">Menu</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link btn small" href="#reserve">Reserve</a>
+        <button class="nav-link theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Toggle color theme">🌙</button>
+      </nav>
+    </div>
+    <div class="mobile-nav" aria-hidden="true">
+      <nav class="mobile-nav-links">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#menu">Menu</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link btn small" href="#reserve">Reserve</a>
+        <button class="nav-link theme-toggle" id="theme-toggle-mobile" aria-pressed="false" aria-label="Toggle color theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h2 class="eyebrow">Authentic • Bold • Warm</h2>
+          <h3 class="hero-title">Taste the heat, savor the flavor</h3>
+          <p class="lead">Locally sourced ingredients, handcrafted spices, and recipes passed down through generations.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#contact"><span class="pepper-ico" aria-hidden="true">🌶</span>Reserve a Table</a>
+            <a class="btn btn-ghost" href="#menu">View Menu</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/_20251229_200839.JPG" alt="Decorative spices illustration" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!--<section id="video" class="video-section container" aria-label="Video section">
+      <video class="simple-video" controls poster="assets/video-poster.svg" preload="metadata" playsinline>
+        <source src="assets/VID_20251225_091733_176.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>-->
+
+    <section id="gallery" class="container gallery">
+      <h4>Gallery</h4>
+      <div class="carousel" aria-roledescription="carousel">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="assets/_20251230_153048.JPG" alt="Dish one"></div>
+          <div class="carousel-slide"><img src="assets/_20251229_200817.JPG" alt="Dish two"></div>
+          <div class="carousel-slide"><img src="assets/_20251230_153953.JPG" alt="Dish three"></div>
+        </div>
+        <button class="carousel-btn prev" aria-label="Previous slide">‹</button>
+        <button class="carousel-btn next" aria-label="Next slide">›</button>
+        <div class="carousel-indicators" aria-hidden="false"></div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h4>About Us</h4>
+      <p>Spice Hut blends traditional recipes with modern techniques to bring you an unforgettable dining experience. From small plates to rich entrees, every dish highlights our signature spice blends.</p>
+    </section>
+
+    <section id="menu" class="container menu">
+      <h4>Featured Menu</h4>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h5>Butter Chicken</h5>
+          <p>Slow-cooked chicken in a buttery tomato sauce. Served with basmati rice.</p>
+          <span class="price">$16</span>
+        </article>
+        <article class="menu-card">
+          <h5>Spicy Lamb Kebab</h5>
+          <p>Marinated lamb char-grilled to perfection. Served with yogurt raita.</p>
+          <span class="price">$18</span>
+        </article>
+        <article class="menu-card">
+          <h5>Vegetarian Thali</h5>
+          <p>A selection of daily vegetarian specialties served with naan.</p>
+          <span class="price">$14</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h4>Reserve</h4>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Hours</strong><br>Tue–Sun: 11:30am – 10:00pm</p>
+          <p><strong>Address</strong><br>123 Flavor Street, Foodtown</p>
+          <p><strong>Phone</strong><br><a href="tel:+1234567890">(123) 456-7890</a></p>
+        </div>
+        <form id="reserve" class="reserve-form" action="mailto:reservations@spicehut.example" method="POST" enctype="text/plain">
+          <label>
+            Your name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Date & Time
+            <input type="text" name="datetime" placeholder="e.g. 2026-01-10 19:00" required>
+          </label>
+          <label>
+            Party size
+            <input type="number" name="party" min="1" value="2">
+          </label>
+          <button class="btn btn-primary" type="submit">Request Reservation</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <small>© <span id="year"></span> Spice Hut — All rights reserved</small>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Replaced video carousel with single interactive player — behavior implemented in js/video.js
+
+    // Simple carousel
+    (function(){
+      const track = document.querySelector('.carousel-track');
+      if(!track) return;
+      const slides = Array.from(track.children);
+      const prev = document.querySelector('.carousel-btn.prev');
+      const next = document.querySelector('.carousel-btn.next');
+      const indicators = document.querySelector('.carousel-indicators');
+      let index = 0;
+
+      slides.forEach((slide, i) => {
+        const dot = document.createElement('button');
+        dot.className = 'dot';
+        dot.addEventListener('click', () => goTo(i));
+        dot.setAttribute('aria-label', 'Go to slide ' + (i+1));
+        indicators.appendChild(dot);
+      });
+
+      const dots = Array.from(indicators.children);
+      function goTo(i){
+        index = (i + slides.length) % slides.length;
+        track.style.transform = 'translateX(-' + (index * 100) + '%)';
+        dots.forEach(d => d.classList.remove('active'));
+        if(dots[index]) dots[index].classList.add('active');
+      }
+
+      next.addEventListener('click', () => goTo(index + 1));
+      prev.addEventListener('click', () => goTo(index - 1));
+
+      let auto = setInterval(() => goTo(index + 1), 4000);
+      const carousel = document.querySelector('.carousel');
+      carousel.addEventListener('mouseenter', () => clearInterval(auto));
+      carousel.addEventListener('mouseleave', () => auto = setInterval(() => goTo(index + 1), 4000));
+
+      goTo(0);
+    })();
+
+    // Mobile nav toggle
+    (function(){
+      const toggle = document.querySelector('.nav-toggle');
+      const mobile = document.querySelector('.mobile-nav');
+      if(!toggle || !mobile) return;
+      toggle.addEventListener('click', () => {
+        const open = mobile.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobile.setAttribute('aria-hidden', open ? 'false' : 'true');
+      });
+      // close when link clicked
+      mobile.addEventListener('click', (e) => {
+        if(e.target.classList.contains('nav-link')){
+          mobile.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          mobile.setAttribute('aria-hidden','true');
+        }
+      });
+    })();
+
+    // Active section highlighting
+    (function(){
+      const links = document.querySelectorAll('.nav-link');
+      const sections = Array.from(document.querySelectorAll('section[id]'));
+      if(!links.length || !sections.length) return;
+      const obs = new IntersectionObserver((entries)=>{
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            const id = entry.target.id;
+            links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+          }
+        });
+      }, {threshold: 0.28});
+      sections.forEach(s => obs.observe(s));
+    })();
+
+    // Back-to-top & parallax
+    (function(){
+      const btn = document.querySelector('.back-to-top');
+      const hero = document.querySelector('.hero');
+      if(btn){
+        window.addEventListener('scroll', () => {
+          if(window.scrollY > 360) btn.classList.add('show'); else btn.classList.remove('show');
+        });
+        btn.addEventListener('click', ()=> window.scrollTo({top:0,behavior:'smooth'}));
+      }
+      if(hero){
+        window.addEventListener('scroll', ()=>{
+          const y = window.scrollY;
+          hero.style.backgroundPosition = 'center ' + (50 - y * 0.03) + '%';
+        });
+      }
+    })();
+  </script>
+  <script src="js/theme.js" defer></script>
+</body> 
+</html>

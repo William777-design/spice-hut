@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#ffe9de" rx="12"/>
+  <g transform="translate(0,0)">
+    <circle cx="220" cy="220" r="120" fill="#c62828" opacity="0.95"/>
+    <rect x="420" y="180" width="520" height="300" rx="18" fill="#ff7043" opacity="0.95"/>
+  </g>
+  <g transform="translate(0,0)" fill="#fff">
+    <text x="50%" y="54%" font-family="Montserrat, sans-serif" font-size="56" text-anchor="middle">Play our story</text>
+  </g>
+</svg>

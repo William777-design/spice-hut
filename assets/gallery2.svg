@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" rx="12" fill="#fff4ea"/>
+  <ellipse cx="420" cy="240" rx="180" ry="120" fill="#ff7043"/>
+  <text x="50%" y="92%" font-family="Montserrat, sans-serif" font-size="22" fill="#6d0d0d" text-anchor="middle">Spice Hut — Dish 2</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" rx="12" fill="#fff4eb"/>
+  <path d="M200 260c80-120 320-120 420 0v50H200v-50z" fill="#ffd9c2"/>
+  <circle cx="560" cy="190" r="80" fill="#c62828"/>
+  <text x="50%" y="92%" font-family="Montserrat, sans-serif" font-size="22" fill="#6d0d0d" text-anchor="middle">Spice Hut — Dish 3</text>
+</svg>
